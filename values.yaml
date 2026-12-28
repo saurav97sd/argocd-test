@@ -201,7 +201,7 @@ istio:
 
 # Istio Gateway configuration.
 gateway:
-  enabled: true
+  enabled: false
   name: hello-web-virtual-gateway
   selectorLabels:
     istio: ingress
@@ -211,7 +211,7 @@ gateway:
     - "*"
 
 virtualService:
-  enabled: true
+  enabled: false
   name: hello-web-virtual-service
   hosts:
     - "*"
