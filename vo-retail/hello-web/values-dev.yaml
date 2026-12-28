@@ -2,3 +2,5 @@
 # Mirrors the real charts repo, where every service has values-<env>.yaml.
 podLabels:
   env: dev
+
+autoscaling.enabled: false
