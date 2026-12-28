@@ -1,0 +1,4 @@
+# Lab: environment file passed by the ApplicationSet (valueFiles: values-<env>.yaml).
+# Mirrors the real charts repo, where every service has values-<env>.yaml.
+podLabels:
+  env: dev
