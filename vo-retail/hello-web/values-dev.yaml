@@ -3,4 +3,5 @@
 podLabels:
   env: dev
 
-autoscaling.enabled: false
+autoscaling
+  enabled: false
