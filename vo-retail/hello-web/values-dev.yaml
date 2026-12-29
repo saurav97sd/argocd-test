@@ -5,3 +5,5 @@ podLabels:
 
 autoscaling:
   enabled: false
+
+replicaCount: 5
